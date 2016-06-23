@@ -1,1 +1,2 @@
-Welcome to the two-factor-auth wiki!
+# Introduction
+This repository contains the web application that handles two factor authentication in Bahmni. This is a plugin based application, where you install a plugin for the third party Short Message Service (SMS) service provider your want to use. [SMS plugins repository](https://github.com/Bahmni/bahmni-sms-plugins) already comes with a few plugins.
